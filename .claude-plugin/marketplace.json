@@ -1,0 +1,22 @@
+{
+  "name": "neis-behavior-log-marketplace",
+  "owner": {
+    "name": "989-alt",
+    "url": "https://github.com/989-alt"
+  },
+  "plugins": [
+    {
+      "name": "neis-behavior-log",
+      "source": {
+        "source": "github",
+        "repo": "989-alt/neis-behavior-log"
+      },
+      "description": "NEIS 행동관찰누가기록 작성 스킬 + 공유 법령 MCP",
+      "version": "1.0.0",
+      "author": { "name": "989-alt" },
+      "homepage": "https://github.com/989-alt/neis-behavior-log",
+      "license": "MIT",
+      "keywords": ["neis", "누가기록", "교사"]
+    }
+  ]
+}

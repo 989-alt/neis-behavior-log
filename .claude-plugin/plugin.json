@@ -1,0 +1,19 @@
+{
+  "name": "neis-behavior-log",
+  "version": "1.0.0",
+  "description": "초·중등 교사가 학생 생활지도·상담·학교폭력·자해 징후·아동학대 의심·긴급제지·학부모 민원 등 교실 사안을 NEIS 누가기록으로 변환하는 스킬. 고위험 유형에서 법령 실시간 검증을 위한 공유 MCP 백엔드를 함께 제공한다.",
+  "author": {
+    "name": "989-alt",
+    "url": "https://github.com/989-alt"
+  },
+  "homepage": "https://github.com/989-alt/neis-behavior-log",
+  "repository": "https://github.com/989-alt/neis-behavior-log",
+  "license": "MIT",
+  "keywords": ["neis", "누가기록", "교사", "생활지도", "korean-law"],
+  "mcpServers": {
+    "korean-law-shared": {
+      "type": "http",
+      "url": "https://korean-law-mcp-shared.vercel.app/mcp"
+    }
+  }
+}
